@@ -1,6 +1,6 @@
-# Model card — LPBF porosity process-window screener (C09)
+# Model card — LPBF porosity process-window screener
 
-**Version:** 0.2.0 · **Date:** 2026-12-01 · **Repository:** C09 lpbf-keyhole-digital-twin
+**Version:** 0.2.0 · **Date:** 2026-12-01 · **Repository:** lpbf-porosity-process-window
 
 ## Intended use
 

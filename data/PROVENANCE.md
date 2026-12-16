@@ -1,4 +1,4 @@
-# Data provenance — C09
+# Data provenance
 
 The headline dataset in this repository is **measured experimental data**, not
 synthetic labels.

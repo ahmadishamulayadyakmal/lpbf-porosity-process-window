@@ -1,4 +1,4 @@
-# V&V report — C09 LPBF keyhole digital twin
+# V&V report — LPBF porosity process window
 
 **Solver / model version:** 0.1.0 · **Date:** 2026-12-01
 **Reference:** Rosenthal moving-point-source solution (external literature, see README R29);
