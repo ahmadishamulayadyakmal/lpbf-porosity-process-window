@@ -1,4 +1,4 @@
-"""Minimal LPBF keyhole / melt-pool digital-twin case study.
+"""LPBF porosity process-window screening on measured AlNiCo 8 data.
 
 All models here are deliberately small and runnable without proprietary data.
 Units are part of the public API: see each function docstring.

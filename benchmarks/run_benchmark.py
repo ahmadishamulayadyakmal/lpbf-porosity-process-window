@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reproduce the C09 measured AlNiCo 8 process-window benchmark.
+"""Reproduce the measured AlNiCo 8 process-window benchmark.
 
 Run from the repository root:
 

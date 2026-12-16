@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+- Renamed the repository from `lpbf-keyhole-digital-twin` to
+  `lpbf-porosity-process-window`; the old name over-claimed. Removed the
+  internal "C09" case label from titles. No numbers changed.
+
 ## [0.2.0] — 2026-12-01
 
 - **Replaced the synthetic benchmark with measured open data**: 115 AlNiCo 8

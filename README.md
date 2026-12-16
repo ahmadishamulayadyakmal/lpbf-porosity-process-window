@@ -1,4 +1,4 @@
-# Porosity process windows in LPBF (C09)
+# LPBF porosity process window (AlNiCo 8, 115 measured specimens)
 
 A reproducible case study built on **measured experimental data**: 115 AlNiCo 8
 specimens manufactured on an SLM 125 HL, with porosity measured on polished
@@ -24,7 +24,7 @@ physical rule.
 
 ## Data (no plant data)
 
-- **Measured, CC BY 4.0:** *Experimental dataset for porosity as a function of
+- **External dataset, not produced by this repository.** Measured, CC BY 4.0: *Experimental dataset for porosity as a function of
   processing parameters in PBF-LB AM of Alnico 8 alloy* — Zenodo
   [DOI 10.5281/zenodo.23390302](https://doi.org/10.5281/zenodo.23390302),
   associated paper
@@ -45,8 +45,8 @@ physical rule.
 
 ## Scope and honest limits
 
-The repository name says *keyhole*, but **this dataset cannot support a
-keyhole-specific claim**. It contains no in-situ melt-pool signal and no
+This repository was renamed from `lpbf-keyhole-digital-twin`. **This dataset
+cannot support a keyhole-specific claim**. It contains no in-situ melt-pool signal and no
 keyhole-labelled observations: the median lack-of-fusion share of total
 porosity is **0.73**, and the Spearman correlation between VED and LoF porosity
 is **−0.855**, i.e. this is a cold/low-energy, lack-of-fusion dominated process

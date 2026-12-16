@@ -334,7 +334,7 @@ def run(output_dir: Path | str | None = None, seed: int = SEED) -> dict:
         }
 
     results: dict = {
-        "case": "C09 lpbf-keyhole-digital-twin",
+        "case": "lpbf-porosity-process-window",
         "version": __version__,
         "data_policy": "MEASURED AlNiCo 8 PBF-LB specimens (Zenodo 23390302, CC BY 4.0); no synthetic labels",
         "provenance": {
