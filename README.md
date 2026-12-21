@@ -132,6 +132,24 @@ this dataset is fairly smooth, but the VED-band split exposes the real limit.
 median LoF share of total porosity = 0.73; Rosenthal PDE residual 0.169 K/s
 against a 1 K/s tolerance (code verification only).
 
+## Results at a glance
+
+All figures are produced by `python figures/make_figures.py` (PNG 600 dpi in `figures/png/`, PDF in `figures/pdf/`) from the bundled measured data and `benchmarks/results.json`; the script asserts that every plotted statistic equals the reported value. Style: Springer Nature (84 / 174 mm width, Times, 7 pt, Okabe-Ito palette, Fluent-style rainbow for the porosity map).
+
+**Fig. 1 - Process-window map** (`figures/png/fig1_process_map.png`). Measured total porosity (colour, 12 discrete levels) at each laser-power / scan-speed setpoint; n = 115 specimens, rings mark the 32 rejects (porosity >= 5 %). *Reading:* porosity rises towards low power and high speed; the worst corner is 100 W at >= 1000 mm/s.
+
+**Fig. 2 - Porosity against VED** (`fig2_porosity_vs_ved.png`). n = 115 (83 accepted, 32 rejected), VED = P/(v h t), log y axis, dashed line = 5 % screening threshold. *Reading:* one variable separates the two classes almost completely; the only reject above 40 J/mm^3 is a single specimen at about 52 J/mm^3.
+
+**Fig. 3 - Lack-of-fusion versus crack porosity** (`fig3_lof_vs_crack.png`). n = 112 specimens that report the split (3 do not). *Reading:* lack of fusion falls steeply with VED (Spearman -0.855 with total LoF, median LoF share 0.73), crack porosity stays near 1 % - a cold, lack-of-fusion-dominated window.
+
+**Fig. 4 - Model against measurement (parity)** (`fig4_parity_ved_model.png`). Out-of-fold predictions of the VED-only regression, 5 folds, n = 115; (a) power-band holdout, pooled MAE 0.140 dex; (b) VED-band holdout, pooled MAE 0.163 dex. *Reading:* the model under-predicts the highest porosities (> 10 %), the extrapolation limit when the highest-porosity VED band is held out.
+
+**Fig. 5 - Regression error and fold spread** (`fig5_regression_mae.png`). MAE of log10(total porosity) (mean +- s.d. over 5 folds) for three predictors and three split types. *Reading:* VED alone halves the error of the mean baseline; six features add nothing and are worse under VED-band extrapolation.
+
+**Fig. 6 - Reject classification** (`fig6_classification_balanced_accuracy.png`). Balanced accuracy (mean +- s.d. over 5 folds) of five predictors on two grouped holdouts. *Reading:* the one-parameter VED threshold matches the six-feature logistic model on a power-band holdout; every model degrades, with large fold spread, on a VED-band holdout.
+
+**Caveats.** One alloy (AlNiCo 8), one machine, one campaign (115 measured specimens, Zenodo 10.5281/zenodo.23390302). The 5 % threshold is a screening choice. Folds are small, so error bars are wide. No keyhole claim is supported, and no plant data are used.
+
 ## Journal references
 
 - **Reijonen et al.**, *Processability of AlNiCo 8 magnets via laser powder bed
